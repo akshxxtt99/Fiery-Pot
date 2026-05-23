@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+*{
+  /* margin:0px; */
+  /* margin: auto; */
+  /* margin-left: 2px; */
+  /* padding:10px; */
+  box-sizing:border-box;
+}
+
+html,body,#root{
+  width:100%;
+  min-height:100vh;
+  overflow-x:hidden;
+}
+
+body{
+  background:black;
+  color:white;
+}
+
+
+
+
+
+/* body{
+  background:black;
+  color:white;
+
+  cursor:url("/cursor.png") 16 16, auto;
+}
+
+button,a{
+  cursor:url("/cursor.png") 16 16, pointer;
+} */
+
